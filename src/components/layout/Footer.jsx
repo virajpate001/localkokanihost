@@ -34,7 +34,7 @@ export default function Footer({ logoUrl }) {
                 <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center">
                   <FiMapPin className="text-accent text-xl" />
                 </div>
-              )}
+              )} 
             </div>
             <span className="font-display font-bold text-2xl">
               Local<span className="text-accent">Kokani</span>
@@ -45,14 +45,14 @@ export default function Footer({ logoUrl }) {
           </p>
           <div className="flex gap-3 mt-5">
             <a
-              href="#"
+              href="https://www.instagram.com/localkokani/"
               aria-label="Instagram"
               className="w-9 h-9 rounded-full bg-white text-secondary  dark:bg-gray-900/10  dark:text-white/90 flex items-center justify-center hover:bg-accent transition-colors"
             >
               <FiInstagram />
             </a>
             <a
-              href="#"
+              href="https://www.facebook.com/share/1bUAFrYYnT/"
               aria-label="Facebook"
               className="w-9 h-9 rounded-full bg-white text-secondary  dark:bg-gray-900/10  dark:text-white/90 flex items-center justify-center hover:bg-accent transition-colors"
             >
@@ -240,7 +240,15 @@ export default function Footer({ logoUrl }) {
 
       <div className="border-t border-white/10 py-5">
         <p className="text-center text-white/60 text-sm">
-          © {year} Local Kokani. All rights reserved.
+          © {year} Local Kokani. All rights reserved. Designed & Developed by{" "}
+          <Link
+            href="https://viraj-pate.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent hover:underline"
+          >
+            Viraj Pate
+          </Link>
         </p>
       </div>
     </footer>

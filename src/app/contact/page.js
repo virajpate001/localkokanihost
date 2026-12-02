@@ -64,8 +64,8 @@ export default function ContactPage() {
               <div>
                 <p className="font-medium text-primary dark:text-white">Email</p>
                 <p className="text-gray-500 text-sm mt-1 dark:text-gray-300">For general enquiries and partnerships</p>
-                <a href="mailto:hello@Local Kokani.com" className="text-secondary text-sm font-medium hover:underline mt-1 inline-block">
-                  hello@Local Kokani.com
+                <a href="mailto:localkokani@gmail.com" className="text-secondary text-sm font-medium hover:underline mt-1 inline-block">
+                  localkokani@gmail.com
                 </a>
               </div>
             </div>
