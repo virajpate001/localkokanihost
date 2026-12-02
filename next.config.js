@@ -30,10 +30,14 @@ const nextConfig = {
     ];
   },
 
-  experimental: {
+    experimental: {
     serverActions: {
       bodySizeLimit: "10mb",
     },
+    // Build fewer pages in parallel so we don't exceed the host's MySQL connection limit.
+    cpus: 1,
+    staticGenerationMaxConcurrency: 2,
+    staticGenerationRetryCount: 3,
   },
 };
 

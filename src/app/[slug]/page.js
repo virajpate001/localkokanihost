@@ -28,7 +28,12 @@ import GuidePage from "@/components/seo-guide/GuidePage";
 export const revalidate = 3600;
 
 export async function generateStaticParams() {
-  const pages = await getAllPublishedLandingPages();
+  let pages = [];
+  try {
+    pages = await getAllPublishedLandingPages();
+  } catch (error) {
+    console.error("generateStaticParams: could not load landing pages", error);
+  }
   const slugs = new Set([...getAllGuideSlugs(), ...pages.map((p) => p.slug)]);
   return [...slugs].map((slug) => ({ slug }));
 }
