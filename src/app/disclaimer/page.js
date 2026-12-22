@@ -410,7 +410,7 @@ export default function DisclaimerPage() {
               </li>
               <li>
                 <strong>Email:</strong>{" "}
-                <a href="mailto:localkokani001@gmail.com">
+                <a href="mailto:localkokani@gmail.com">
                   localkokani@gmail.com
                 </a>
               </li>

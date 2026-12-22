@@ -3,17 +3,14 @@ import { SITE_NAME } from "@/lib/siteConfig";
 
 const guide = {
   slug: "best-hotels-in-konkan",
-  metaTitle: "Best Hotels in Konkan (Maharashtra): Beach, Sea-View & Luxury Stays",
+  metaTitle:
+    "Best Hotels in Konkan (Maharashtra): Beach, Sea-View & Luxury Stays",
   metaDescription:
     "Where to stay in Konkan: the best beach, sea-facing, luxury and budget hotels across Raigad, Ratnagiri and Sindhudurg, with best time to visit, distances from Mumbai and trip FAQs.",
-  trail: [
-   
-    { name: "Best Hotels in Konkan" },
-  ],
+  trail: [{ name: "Best Hotels in Konkan" }],
   hero: {
     h1: "Best hotels in Konkan, Maharashtra",
-    lead:
-      "Where to stay along 720 km of coast, from Alibaug to Sindhudurg: beach hotels, sea-facing rooms, luxury resorts, budget stays and homestays, chosen by what you want from the trip.",
+    lead: "Where to stay along 720 km of coast, from Alibaug to Sindhudurg: beach hotels, sea-facing rooms, luxury resorts, budget stays and homestays, chosen by what you want from the trip.",
     buttons: [
       { label: "Top Konkan stays", variant: "primary", href: "#picks" },
       { label: "How to choose", variant: "ghost", href: "#types" },
@@ -30,8 +27,7 @@ const guide = {
       type: "regionStays",
       id: "picks",
       heading: "Top Konkan stays right now",
-      sub:
-        "Filter by the kind of stay and the destination. Every listing is booked directly with the property over WhatsApp, with no payment gateway and no booking fee.",
+      sub: "Filter by the kind of stay and the destination. Every listing is booked directly with the property over WhatsApp, with no payment gateway and no booking fee.",
       typeFilterLabel: "Type of stay",
       placeFilterLabel: "Destination",
       allTypesLabel: "All types",
@@ -45,53 +41,52 @@ const guide = {
       fine: null,
       listings: [
         {
-          name: "Sea View Beach Resort, Shekhadi",
-          place: "Shrivardhan",
-          types: ["Beach", "Sea-view"],
-          note: "Resort in Shekhadi near Shrivardhan beach. Add price, room types and photos from your listing.",
-          href: "konkan-hotels-sea-view-beach-resort-shekhadi",
-          whatsappMessage:
-            `Hi, I am interested in Sea View Beach Resort, Shekhadi from ${SITE_NAME}. Please share availability and rates. Dates: ___ . Guests: ___ .`,
+          name: "The Fern Silvanus Resort, Chaul",
+          place: "Alibaug",
+          types: ["Luxury", "Pool", "Beach"],
+          note: "Upscale resort nestled in greenery near Revdanda Beach on the Alibaug–Revdanda Road. Features spacious rooms, high-speed Wi-Fi, banquet services, and a swimming pool (tariffs typically ₹4,500+ / night).",
+          href: "konkan-hotels-the-fern-silvanus-resort-alibaug",
+          whatsappMessage: `Hi, I found The Fern Silvanus Resort, Chaul on ${SITE_NAME} and would like to check availability and rates.\n\nCheck-in / Check-out: \nGuests: `,
         },
         {
-          name: "Your Diveagar listing",
-          place: "Diveagar",
-          types: ["Beach"],
-          note: "Replace with a verified Diveagar property.",
-          href: "konkan-hotels-diveagar",
-          sample: true,
+          name: "Tranquil Coast Resorts, Nagaon",
+          place: "Alibaug",
+          types: ["Beach", "Sea-view", "Pool"],
+          note: "Beachfront property right on Nagaon Beach offering deluxe rooms and cozy villas with sea-view balconies, a café, swimming pool, and conference hall (tariffs typically ₹3,450+ / night).",
+          href: "konkan-hotels-tranquil-coast-resorts-nagaon",
+          whatsappMessage: `Hi, I found Tranquil Coast Resorts, Nagaon on ${SITE_NAME} and would like to check availability and rates.\n\nCheck-in / Check-out: \nGuests: `,
         },
         {
-          name: "Your Harihareshwar listing",
-          place: "Harihareshwar",
-          types: ["Budget"],
-          note: "Replace with a verified Harihareshwar property.",
-          href: "konkan-hotels-harihareshwar",
-          sample: true,
-        },
-        {
-          name: "Your Tarkarli listing",
-          place: "Tarkarli-Malvan",
+          name: "Prakruti Resort",
+          place: "Kashid",
           types: ["Beach", "Family"],
-          note: "Replace with a verified Tarkarli or Malvan property.",
-          href: "konkan-hotels-tarkarli-malvan",
-          sample: true,
+          note: "Comfortable beach-road resort in Kashid suited for families and short weekend getaways from Mumbai, offering easy access to Kashid's white-sand coastline.",
+          href: "konkan-hotels-prakruti-resort-kashid",
+          whatsappMessage: `Hi, I found Prakruti Resort, Kashid on ${SITE_NAME} and would like to check availability and rates.\n\nCheck-in / Check-out: \nGuests: `,
         },
         {
-          name: "Your Ganpatipule listing",
-          place: "Ganpatipule",
-          types: ["Luxury", "Sea-view"],
-          note: "Replace with a verified Ganpatipule property.",
-          href: "konkan-hotels-ganpatipule",
-          sample: true,
+          name: "Betelnut Resort",
+          place: "Diveagar",
+          types: ["Beach", "Pool", "Sea-view"],
+          note: "Quiet cottage-style resort near Diveagar Beach featuring contemporary interiors, daily housekeeping, in-room dining, outdoor games, and a swimming pool (tariffs typically ₹2,900+ / night).",
+          href: "konkan-hotels-betelnut-resort-diveagar",
+          whatsappMessage: `Hi, I found Betelnut Resort, Diveagar on ${SITE_NAME} and would like to check availability and rates.\n\nCheck-in / Check-out: \nGuests: `,
         },
         {
-          name: "Your Dapoli homestay",
+          name: "Lotus an Eco Beach Resort, Murud",
           place: "Dapoli",
-          types: ["Homestay"],
-          note: "Replace with a verified Dapoli homestay.",
-          href: "konkan-hotels-dapoli",
-          sample: true,
+          types: ["Beach", "Sea-view", "Eco"],
+          note: "Eco-conscious beachfront resort facing Murud Beach near Suvarnadurg Fort, offering spacious rooms, sea-view balconies, and outdoor activities like archery (tariffs typically ₹7,200–₹9,000 / night).",
+          href: "konkan-hotels-lotus-eco-beach-resort-dapoli",
+          whatsappMessage: `Hi, I found Lotus an Eco Beach Resort, Murud on ${SITE_NAME} and would like to check availability and rates.\n\nCheck-in / Check-out: \nGuests: `,
+        },
+        {
+          name: "Guhagar Beach Resort, Savarde",
+          place: "Guhagar",
+          types: ["Beach", "Premium", "Couple-friendly"],
+          note: "Peaceful premium base near Savarde in Guhagar, close to the quiet casuarina-lined beach and Vyadeshwar Temple. Well suited for couples, families, and small events.",
+          href: "konkan-hotels-guhagar-beach-resort-savarde",
+          whatsappMessage: `Hi, I found Guhagar Beach Resort, Savarde on ${SITE_NAME} and would like to check availability and rates.\n\nCheck-in / Check-out: \nGuests: `,
         },
       ],
     },
@@ -99,8 +94,7 @@ const guide = {
     {
       type: "clusters",
       heading: "Best hotels in Konkan by type of stay",
-      sub:
-        "The right hotel depends on what you want from the coast. Start with the style of stay, then pick a destination.",
+      sub: "The right hotel depends on what you want from the coast. Start with the style of stay, then pick a destination.",
       clusters: [
         {
           heading: "By type of stay",
@@ -144,9 +138,7 @@ const guide = {
     {
       type: "guide",
       heading: "How to choose a Konkan hotel",
-      toc: [
-        { id: "how-choose", label: "How to choose" },
-      ],
+      toc: [{ id: "how-choose", label: "How to choose" }],
       sections: [
         {
           id: "how-choose",
@@ -161,8 +153,7 @@ const guide = {
     {
       type: "clusters",
       heading: "Where to stay: Konkan destinations",
-      sub:
-        "\"Konkan\" covers the coastal belt of Maharashtra through Raigad, Ratnagiri and Sindhudurg districts, so the right base depends on how far you want to drive.",
+      sub: '"Konkan" covers the coastal belt of Maharashtra through Raigad, Ratnagiri and Sindhudurg districts, so the right base depends on how far you want to drive.',
       clusters: [
         {
           heading: "Destinations",
@@ -232,8 +223,7 @@ const guide = {
       type: "seasonBar",
       id: "season",
       heading: "Best time to visit Konkan",
-      sub:
-        "October to February is the best window: dry, sunny and comfortable, with calm seas. March to May is hot and humid. June to September is monsoon: the coast is green and cheap but the sea is rough, and many beach activities close.",
+      sub: "October to February is the best window: dry, sunny and comfortable, with calm seas. March to May is hot and humid. June to September is monsoon: the coast is green and cheap but the sea is rough, and many beach activities close.",
       ariaLabel:
         "Month by month suitability: October to February best, March to May hot, June to September monsoon",
       months: [
@@ -255,8 +245,7 @@ const guide = {
         { band: "fair", label: "Hot, still fine" },
         { band: "monsoon", label: "Monsoon" },
       ],
-      fine:
-        "Full month-by-month detail: [best time to visit Konkan](guide:konkan-guide-best-time-to-visit). If the monsoon is your plan, see [monsoon stays in Konkan](guide:konkan-guide-monsoon-stays).",
+      fine: "Full month-by-month detail: [best time to visit Konkan](guide:konkan-guide-best-time-to-visit). If the monsoon is your plan, see [monsoon stays in Konkan](guide:konkan-guide-monsoon-stays).",
     },
 
     {
@@ -380,7 +369,10 @@ Details and route options are in [distance from Mumbai by road](guide:konkan-gui
       type: "cta",
       heading: "Ready to book?",
       text: "Message the property directly on WhatsApp. Prices are in INR and there are no booking fees.",
-      button: { label: "Browse all Konkan hotels", guide: "best-hotels-in-konkan" },
+      button: {
+        label: "Browse all Konkan hotels",
+        guide: "best-hotels-in-konkan",
+      },
     },
   ],
 };
