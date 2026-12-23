@@ -14,7 +14,7 @@ const guide = {
     buttons: [
       { label: "Rank the beaches", variant: "primary", href: "#tool" },
       { label: "Compare one-to-one", variant: "ghost", href: "#towns" },
-    ],
+    ], 
   },
   blocks: [
     {

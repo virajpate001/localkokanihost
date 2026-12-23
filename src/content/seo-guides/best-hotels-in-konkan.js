@@ -2,7 +2,7 @@
 import { SITE_NAME } from "@/lib/siteConfig";
 
 const guide = {
-  slug: "best-hotels-in-konkan",
+  slug: "best-hotels-in-konkan", 
   metaTitle:
     "Best Hotels in Konkan (Maharashtra): Beach, Sea-View & Luxury Stays",
   metaDescription:

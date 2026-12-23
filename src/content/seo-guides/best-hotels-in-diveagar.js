@@ -7,10 +7,11 @@
 // once that page exists; until then they render as plain text.
 import { SITE_NAME } from "@/lib/siteConfig";
 
-const guide = { 
+const guide = {
   slug: "best-hotels-in-diveagar",
   metaTitle: "Best Hotels in Diveagar: Beach Stays, Resorts & Booking Guide",
-  metaDescription: "Find the best hotels in Diveagar: stays near the beach, luxury resorts, hotels with a pool and family-friendly options. Compare, then book directly on WhatsApp.",
+  metaDescription:
+    "Find the best hotels in Diveagar: stays near the beach, luxury resorts, hotels with a pool and family-friendly options. Compare, then book directly on WhatsApp.",
   trail: [
     {
       name: "Diveagar Travel Guide",
@@ -59,7 +60,7 @@ const guide = {
           note: "Stays close to the sand. Ask each one for the walking time.",
           match: {
             fact: "tags",
-            has: "beach", 
+            has: "beach",
           },
           guide: "hotels-near-diveagar-beach",
           more: "Read the near-the-beach guide",
@@ -144,8 +145,10 @@ const guide = {
           },
         ],
       },
-      message: "Hi, I found {name} on {site}. I'd like to check availability and rates. Dates: ___ . Guests: ___ .",
-      empty: "No stays match this filter yet. Choose another, or message us on WhatsApp and we will help you find one.",
+      message:
+        "Hi, I found {name} on {site}. I'd like to check availability and rates. Dates: ___ . Guests: ___ .",
+      empty:
+        "No stays match this filter yet. Choose another, or message us on WhatsApp and we will help you find one.",
       cta: "Check availability on WhatsApp",
     },
     {
@@ -254,7 +257,7 @@ The full walkthrough is in [how to book Diveagar hotels](guide:how-to-book-divea
             },
             {
               q: "What is the best hotel near Diveagar Beach?",
-              a: "Filter the list above by \"Near the beach\", then compare. Our [near-the-beach guide](guide:hotels-near-diveagar-beach) explains what to ask so that \"near\" means what you expect.",
+              a: 'Filter the list above by "Near the beach", then compare. Our [near-the-beach guide](guide:hotels-near-diveagar-beach) explains what to ask so that "near" means what you expect.',
             },
             {
               q: "Are there good hotels in Diveagar for families?",
@@ -444,7 +447,8 @@ The full walkthrough is in [how to book Diveagar hotels](guide:how-to-book-divea
           ],
         },
       ],
-      footer: "[Back to the full Diveagar travel guide](guide:diveagar-travel-guide)",
+      footer:
+        "[Back to the full Diveagar travel guide](guide:diveagar-travel-guide)",
     },
   ],
 };

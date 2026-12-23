@@ -1,4 +1,4 @@
-// src/content/seo-guides/diveagar-2-day-itinerary.js
+// src/content/seo-guides/diveagar-2-day-itinerary.js 
 const guide = {
   slug: "diveagar-2-day-itinerary",
   metaTitle: "2-Day Diveagar Itinerary: A Relaxed Weekend Plan",

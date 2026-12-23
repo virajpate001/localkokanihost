@@ -15,7 +15,7 @@ const guide = {
       { label: "Match me to a season", variant: "primary", href: "#match" },
       { label: "Compare the seasons", variant: "ghost", href: "#seasons" },
     ],
-  },
+  }, 
   blocks: [
     {
       type: "answer",

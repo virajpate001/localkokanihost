@@ -4,7 +4,7 @@
 // src/components/seo-guide/GuidePage.jsx). Block types are documented in
 // src/content/seo-guides/README.md. Brand name comes from SITE_NAME so it
 // follows siteConfig. Links written as (guide:some-slug) only become real links
-// once that page exists; until then they render as plain text.
+// once that page exists; until then they render as plain text. 
 
 const guide = {
   slug: "best-month-diveagar-beach",

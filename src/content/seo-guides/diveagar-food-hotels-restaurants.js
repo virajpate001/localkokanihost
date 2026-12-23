@@ -1,5 +1,5 @@
 // src/content/seo-guides/diveagar-food-hotels-restaurants.js
-import { SITE_NAME } from "@/lib/siteConfig";
+import { SITE_NAME } from "@/lib/siteConfig"; 
 
 const guide = {
   slug: "diveagar-food-hotels-restaurants",
